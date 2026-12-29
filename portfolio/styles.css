@@ -545,3 +545,25 @@ a.contact-lien:hover { background: rgba(255, 255, 255, .15); color: #fff; }
 .pied .marque, .pied .marque:hover { color: #fff; }
 .pied .marque small { color: rgba(255, 255, 255, .6); }
 .pied-bas { border-top-color: rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .55); }
+
+/* ===== Menu mobile (correctif 29/12) =====
+   Le flou de l'en-tête passe sur un pseudo-élément : appliqué à l'en-tête lui-même,
+   il piégeait le menu déroulant. Le menu s'ouvre sous l'en-tête et défile s'il est long. */
+.entete { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.entete::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: rgba(255, 255, 255, .9);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  backdrop-filter: saturate(160%) blur(14px);
+}
+.menu-btn { position: relative; z-index: 2; touch-action: manipulation; }
+.menu-btn svg { pointer-events: none; }
+@media (max-width: 920px) {
+  .nav {
+    position: absolute; top: 100%; left: 0; right: 0; inset: auto;
+    top: 100%; left: 0; right: 0;
+    max-height: calc(100vh - 72px); max-height: calc(100dvh - 72px); overflow-y: auto;
+    z-index: 60;
+  }
+  .nav.ouvert { display: flex; }
+}
