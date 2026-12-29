@@ -567,3 +567,7 @@ a.contact-lien:hover { background: rgba(255, 255, 255, .15); color: #fff; }
   }
   .nav.ouvert { display: flex; }
 }
+
+/* ===== Marges latérales du haut de page (29/12) ===== */
+.conteneur.hero-grille { padding-left: 22px; padding-right: 22px; }
+@media (max-width: 640px) { .conteneur.hero-grille { padding-left: 18px; padding-right: 18px; } }
