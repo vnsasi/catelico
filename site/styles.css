@@ -34,8 +34,8 @@
   --slate-900: #0f172a;
 
   --degrade: linear-gradient(135deg, var(--c-700) 0%, var(--c-950) 100%);
-  --ombre-douce: 0 1px 2px rgba(4, 0, 87, .04), 0 8px 24px -12px rgba(4, 0, 87, .14);
-  --ombre-forte: 0 2px 4px rgba(4, 0, 87, .06), 0 24px 48px -20px rgba(4, 0, 87, .35);
+  --ombre-douce: 0 1px 2px rgba(15, 23, 42, .04), 0 8px 24px -12px rgba(15, 23, 42, .14);
+  --ombre-forte: 0 2px 4px rgba(15, 23, 42, .06), 0 24px 48px -20px rgba(15, 23, 42, .35);
   --rayon: 20px;
   --largeur: 1160px;
   --transition: 180ms cubic-bezier(.2, .7, .2, 1);
@@ -107,8 +107,8 @@ a:hover { color: var(--c-900); }
 }
 .btn svg { width: 18px; height: 18px; }
 .btn:active { transform: translateY(1px); }
-.btn-primaire { background: var(--c-700); color: #fff; box-shadow: 0 8px 20px -8px rgba(16, 0, 235, .55); }
-.btn-primaire:hover { background: var(--c-800); color: #fff; box-shadow: 0 12px 26px -10px rgba(16, 0, 235, .6); }
+.btn-primaire { background: var(--c-700); color: #fff; box-shadow: 0 8px 20px -8px rgba(15, 23, 42, .55); }
+.btn-primaire:hover { background: var(--c-800); color: #fff; box-shadow: 0 12px 26px -10px rgba(15, 23, 42, .6); }
 .btn-clair { background: #fff; color: var(--c-950); }
 .btn-clair:hover { background: var(--c-50); color: var(--c-950); }
 .btn-contour { background: transparent; color: var(--c-950); border: 1.5px solid var(--slate-300); }
@@ -125,7 +125,7 @@ a:hover { color: var(--c-900); }
   border-bottom: 1px solid transparent;
   transition: border-color var(--transition), box-shadow var(--transition);
 }
-.entete.defile { border-bottom-color: var(--slate-200); box-shadow: 0 6px 24px -18px rgba(4, 0, 87, .4); }
+.entete.defile { border-bottom-color: var(--slate-200); box-shadow: 0 6px 24px -18px rgba(15, 23, 42, .4); }
 .entete-int { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; }
 
 .marque { display: inline-flex; align-items: center; gap: 11px; color: var(--c-950); font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; }
@@ -151,7 +151,7 @@ a:hover { color: var(--c-900); }
   .nav {
     position: fixed; inset: 72px 0 auto 0; flex-direction: column; align-items: stretch; gap: 4px;
     padding: 14px 22px 22px; background: #fff; border-bottom: 1px solid var(--slate-200);
-    box-shadow: 0 24px 40px -24px rgba(4, 0, 87, .35);
+    box-shadow: 0 24px 40px -24px rgba(15, 23, 42, .35);
     transform: translateY(-8px); opacity: 0; visibility: hidden;
     transition: opacity var(--transition), transform var(--transition), visibility var(--transition);
   }
@@ -166,7 +166,7 @@ a:hover { color: var(--c-900); }
   content: ""; position: absolute; inset: 0;
   background:
     radial-gradient(60% 70% at 85% 10%, rgba(78, 75, 255, .55) 0%, transparent 60%),
-    radial-gradient(50% 60% at 0% 100%, rgba(16, 0, 235, .55) 0%, transparent 60%),
+    radial-gradient(50% 60% at 0% 100%, rgba(15, 23, 42, .55) 0%, transparent 60%),
     var(--degrade);
 }
 .hero::after {
@@ -229,7 +229,7 @@ a:hover { color: var(--c-900); }
 }
 .appel::after {
   content: ""; position: absolute; width: 420px; height: 420px; right: -120px; top: -160px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(149, 148, 255, .45) 0%, transparent 65%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--c-300) 45%, transparent) 0%, transparent 65%);
 }
 .appel > * { position: relative; z-index: 1; }
 .appel h2 { color: #fff; margin-bottom: .3em; }
@@ -338,7 +338,7 @@ a:hover { color: var(--c-900); }
 }
 .portrait .monogramme { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: clamp(5rem, 12vw, 8rem); font-weight: 800; letter-spacing: -0.05em; color: rgba(255, 255, 255, .14); }
 .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.portrait-legende { position: relative; background: rgba(4, 0, 87, .55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, .18); border-radius: 16px; padding: 14px 18px; }
+.portrait-legende { position: relative; background: rgba(15, 23, 42, .55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, .18); border-radius: 16px; padding: 14px 18px; }
 .portrait-legende b { display: block; font-size: 1.05rem; }
 .portrait-legende span { font-size: .85rem; color: rgba(255, 255, 255, .78); }
 .chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 26px 0 30px; }
@@ -367,24 +367,24 @@ a:hover { color: var(--c-900); }
 .merci .icone svg { width: 34px; height: 34px; }
 
 /* ===== Thème clair (29/12) : fond blanc, indigo seulement en touches ===== */
-.btn-primaire { background: var(--c-950); box-shadow: 0 10px 22px -12px rgba(4, 0, 87, .55); }
-.btn-primaire:hover { background: var(--c-900); box-shadow: 0 14px 26px -12px rgba(4, 0, 87, .55); }
+.btn-primaire { background: var(--c-950); box-shadow: 0 10px 22px -12px rgba(15, 23, 42, .55); }
+.btn-primaire:hover { background: var(--c-900); box-shadow: 0 14px 26px -12px rgba(15, 23, 42, .55); }
 .hero { background: #fff; color: var(--slate-700); border-bottom: 1px solid var(--slate-200); }
 .hero::before {
   background:
-    radial-gradient(42% 55% at 92% 0%, rgba(187, 186, 255, .42) 0%, transparent 70%),
-    radial-gradient(38% 50% at 0% 100%, rgba(231, 231, 255, .85) 0%, transparent 70%),
-    linear-gradient(180deg, #fbfbff 0%, #fff 100%);
+    radial-gradient(42% 55% at 92% 0%, color-mix(in srgb, var(--c-200) 42%, transparent) 0%, transparent 70%),
+    radial-gradient(38% 50% at 0% 100%, color-mix(in srgb, var(--c-100) 85%, transparent) 0%, transparent 70%),
+    linear-gradient(180deg, var(--c-50) 0%, #fff 100%);
 }
 .hero::after {
   opacity: 1;
-  background-image: linear-gradient(rgba(4, 0, 87, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(4, 0, 87, .045) 1px, transparent 1px);
+  background-image: linear-gradient(color-mix(in srgb, var(--c-950) 5%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--c-950) 5%, transparent) 1px, transparent 1px);
 }
 .hero h1, .hero h2, .hero h3 { color: var(--c-950); }
 .hero .surtitre { color: var(--c-700); }
 .hero-texte { color: var(--slate-600); }
 .appel { background: var(--c-50); color: var(--slate-700); border: 1px solid var(--c-100); }
-.appel::after { background: radial-gradient(circle, rgba(187, 186, 255, .5) 0%, transparent 65%); }
+.appel::after { background: radial-gradient(circle, color-mix(in srgb, var(--c-200) 50%, transparent) 0%, transparent 65%); }
 .appel h2 { color: var(--c-950); }
 .appel p { color: var(--slate-600); }
 .etapes li::before { background: var(--c-50); color: var(--c-800); border: 1px solid var(--c-100); }
@@ -399,6 +399,34 @@ a:hover { color: var(--c-900); }
 .pilier strong { color: var(--c-950); }
 .pilier span { color: var(--slate-600); }
 .tableau { border: 1px solid var(--slate-200); box-shadow: var(--ombre-forte); }
-.carte:hover .icone { background: var(--c-950); color: #fff; }
-.surtitre { color: var(--c-800); }
 .merci .icone { background: var(--c-50); color: var(--c-800); border: 1px solid var(--c-100); }
+
+/* ===== Palettes de couleurs (29/12) =====
+   Changer de palette : <html data-palette="marine"> (ou emeraude, petrole, anthracite).
+   Sans attribut, la palette indigo s'applique. */
+:root { --accent: var(--c-700); }
+[data-palette="marine"] {
+  --c-50: #f2f5fa; --c-100: #e3e9f3; --c-200: #c5d2e6; --c-300: #9bb1d2; --c-400: #6a88b8;
+  --c-500: #46699e; --c-600: #335284; --c-700: #27416b; --c-800: #1f3456; --c-900: #172843; --c-950: #0d182b;
+  --accent: #a8780f;
+}
+[data-palette="emeraude"] {
+  --c-50: #ecfdf5; --c-100: #d1fae5; --c-200: #a7f3d0; --c-300: #6ee7b7; --c-400: #34d399;
+  --c-500: #10b981; --c-600: #059669; --c-700: #047857; --c-800: #065f46; --c-900: #064e3b; --c-950: #022c22;
+  --accent: #047857;
+}
+[data-palette="petrole"] {
+  --c-50: #f0f9fa; --c-100: #d9f0f2; --c-200: #b3e0e5; --c-300: #7ec7cf; --c-400: #48a5b1;
+  --c-500: #2b8794; --c-600: #1f6d79; --c-700: #1b5863; --c-800: #184851; --c-900: #143b43; --c-950: #0a242a;
+  --accent: #1f6d79;
+}
+[data-palette="anthracite"] {
+  --c-50: #f6f6f7; --c-100: #ececee; --c-200: #d6d6da; --c-300: #b4b4bb; --c-400: #8b8b94;
+  --c-500: #6b6b74; --c-600: #55555d; --c-700: #3f3f46; --c-800: #2e2e33; --c-900: #222226; --c-950: #141417;
+  --accent: #a8780f;
+}
+.icone, .coches svg, .competences svg { color: var(--accent); }
+.surtitre { color: var(--accent); }
+.hero .surtitre { color: var(--accent); }
+.carte:hover .icone { background: var(--c-950); color: #fff; }
+.chiffre b { color: var(--accent); }
