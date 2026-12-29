@@ -405,6 +405,7 @@ a:hover { color: var(--c-900); }
    Changer de palette : <html data-palette="marine"> (ou emeraude, petrole, anthracite).
    Sans attribut, la palette indigo s'applique. */
 :root { --accent: var(--c-700); }
+/* Palette retenue par Vincent le 29/12 : marine et or (data-palette="marine" sur <html>). */
 [data-palette="marine"] {
   --c-50: #f2f5fa; --c-100: #e3e9f3; --c-200: #c5d2e6; --c-300: #9bb1d2; --c-400: #6a88b8;
   --c-500: #46699e; --c-600: #335284; --c-700: #27416b; --c-800: #1f3456; --c-900: #172843; --c-950: #0d182b;
@@ -430,3 +431,5 @@ a:hover { color: var(--c-900); }
 .hero .surtitre { color: var(--accent); }
 .carte:hover .icone { background: var(--c-950); color: #fff; }
 .chiffre b { color: var(--accent); }
+
+[data-palette="marine"] .marque svg, [data-palette="marine"] .pied .marque svg { --c-200: #d9b45a; }
