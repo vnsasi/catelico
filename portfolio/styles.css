@@ -286,7 +286,7 @@ a:hover { color: var(--c-900); }
 }
 
 /* ===== Portfolio de François Nsasi ===== */
-.hero-grille { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; padding: clamp(56px, 8vw, 104px) 0 clamp(64px, 9vw, 116px); }
+.hero-grille { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; padding-top: clamp(56px, 8vw, 104px); padding-bottom: clamp(64px, 9vw, 116px); }
 @media (max-width: 920px) { .hero-grille { grid-template-columns: 1fr; gap: 40px; } }
 .hero h1 { margin-bottom: .25em; }
 .hero-titre { font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 650; color: var(--c-200); margin-bottom: 18px; }
@@ -465,7 +465,7 @@ body { overflow-x: clip; }
   .conteneur { padding: 0 18px; }
   .section { padding: 56px 0; }
   .section-tete { margin-bottom: 32px; }
-  .hero-grille { padding: 40px 0 56px; gap: 36px; }
+  .hero-grille { padding-top: 40px; padding-bottom: 56px; gap: 36px; }
   .actions .btn, .appel .btn { flex: 1 1 100%; width: 100%; }
   .carte, .etapes li { padding: 22px; }
   .tableau { padding: 16px; border-radius: 20px; }
