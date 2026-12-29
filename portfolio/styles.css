@@ -492,3 +492,56 @@ body { overflow-x: clip; }
   .mini-chiffres span { font-size: .7rem; }
   .kpi span, .kpi em { font-size: .66rem; }
 }
+
+/* ===== Indigo doux et fonds colorés (29/12) =====
+   Nuance choisie par l'attribut data-indigo sur <html> : doux (par défaut), ardoise ou lavande. */
+:root {
+  --indigo: #4c47a3; --indigo-fonce: #2e2a6b; --teinte: #eeedf8; --teinte-2: #e3e1f3; --bande: #2b2860;
+}
+[data-indigo="ardoise"] { --indigo: #46508f; --indigo-fonce: #2a3160; --teinte: #eceef6; --teinte-2: #dfe3f0; --bande: #262c55; }
+[data-indigo="lavande"] { --indigo: #5a5fae; --indigo-fonce: #363a7a; --teinte: #efeffa; --teinte-2: #e2e3f5; --bande: #30336b; }
+
+.btn-primaire { box-shadow: 0 10px 22px -12px color-mix(in srgb, var(--indigo) 70%, transparent); }
+.btn-primaire:hover { background: var(--indigo-fonce); }
+.btn-contour:hover { border-color: var(--teinte-2); background: var(--teinte); color: var(--indigo-fonce); }
+.menu-btn, .langue { color: var(--indigo-fonce); }
+.langue:hover { border-color: var(--teinte-2); background: var(--teinte); }
+
+/* Fonds : plus de couleur, moins de blanc */
+.section-grise { background: var(--teinte); }
+.hero { border-bottom: 0; }
+.hero::before {
+  background:
+    radial-gradient(45% 60% at 92% 0%, color-mix(in srgb, var(--indigo) 22%, transparent) 0%, transparent 70%),
+    radial-gradient(40% 55% at 0% 100%, color-mix(in srgb, var(--indigo) 14%, transparent) 0%, transparent 70%),
+    linear-gradient(180deg, var(--teinte) 0%, #fff 100%);
+}
+.hero::after { background-image: linear-gradient(color-mix(in srgb, var(--indigo) 7%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--indigo) 7%, transparent) 1px, transparent 1px); }
+.pilier, .tableau, .carte-profil { border-color: var(--teinte-2); }
+.nav a:not(.btn):hover, .nav a.actif { background: var(--teinte); color: var(--indigo-fonce); }
+.pastilles li { background: #fff; border-color: var(--teinte-2); color: var(--indigo-fonce); }
+.section-grise .carte, .section-grise .etapes li, .section-grise .frise li, .section-grise .competences li { border-color: var(--teinte-2); }
+.etapes li::before { background: var(--indigo); color: #fff; border: 0; }
+
+/* Bandeaux en indigo doux */
+.appel, .contact-carte { background: var(--bande); color: #fff; border: 0; }
+.appel::after, .contact-carte::after { background: radial-gradient(circle, color-mix(in srgb, var(--indigo) 70%, transparent) 0%, transparent 65%); }
+.appel h2, .contact-carte h2 { color: #fff; }
+.appel p, .contact-carte p { color: rgba(255, 255, 255, .8); }
+.appel .btn-primaire { background: #fff; color: var(--indigo-fonce); box-shadow: none; }
+.appel .btn-primaire:hover { background: var(--teinte); color: var(--indigo-fonce); }
+.contact-carte .surtitre { color: #e2c26e; }
+.contact-lien { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .16); color: #fff; }
+a.contact-lien:hover { background: rgba(255, 255, 255, .15); color: #fff; }
+.contact-lien .icone { background: rgba(255, 255, 255, .14); color: #e2c26e; }
+.contact-lien small { color: rgba(255, 255, 255, .65); }
+.contact-lien b { color: #fff; }
+
+/* Pied de page en indigo doux */
+.pied { background: var(--bande); color: rgba(255, 255, 255, .72); border-top: 0; }
+.pied a { color: rgba(255, 255, 255, .86); }
+.pied a:hover { color: #fff; }
+.pied h4 { color: #e2c26e; }
+.pied .marque, .pied .marque:hover { color: #fff; }
+.pied .marque small { color: rgba(255, 255, 255, .6); }
+.pied-bas { border-top-color: rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .55); }
