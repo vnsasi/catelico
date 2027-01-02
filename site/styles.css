@@ -601,6 +601,6 @@ a.contact-lien:hover { background: rgba(255, 255, 255, .15); color: #fff; }
 #contact .mention { margin-top: 18px; }
 @media (max-width: 640px) { .frise { padding-left: 24px; } .frise li::before { left: -23px; } }
 /* Encart du haut : la pastille passe sous la carte pour ne plus cacher la dernière ligne */
-.tableau { margin-bottom: 34px; }
-.tableau .pastille-flottante { bottom: -30px; }
+.tableau { margin-bottom: 60px; }
+.tableau .pastille-flottante { bottom: -58px; }
 @media (max-width: 640px) { .tableau { margin-bottom: 0; } }
