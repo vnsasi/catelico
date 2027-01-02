@@ -1,9 +1,41 @@
-// Catelico : menu mobile, en-tête au défilement, apparitions douces, année.
+// Catelico : langue FR/EN, menu mobile, en-tête, apparitions, année.
 (function () {
-  var entete = document.getElementById("entete");
+  var racine = document.documentElement;
+
+  // Langue : le français est dans le HTML, l'anglais dans les attributs data-en
+  var textes = document.querySelectorAll("[data-en]");
+  textes.forEach(function (el) { el.dataset.fr = el.textContent; });
+  var titres = {
+    fr: document.title,
+    en: "CATELICO | Fractional CFO & strategic financial advisory"
+  };
+  var boutonLangue = document.getElementById("langue");
+
+  function changerLangue(langue) {
+    textes.forEach(function (el) { el.textContent = el.dataset[langue]; });
+    racine.lang = langue;
+    document.title = titres[langue];
+    if (boutonLangue) {
+      boutonLangue.textContent = langue === "fr" ? "EN" : "FR";
+      boutonLangue.lang = langue === "fr" ? "en" : "fr";
+      boutonLangue.setAttribute("aria-label", langue === "fr" ? "Switch to English" : "Passer en français");
+    }
+    try { localStorage.setItem("langue", langue); } catch (e) {}
+  }
+
+  if (boutonLangue) {
+    boutonLangue.addEventListener("click", function () {
+      changerLangue(racine.lang === "fr" ? "en" : "fr");
+    });
+  }
+  try {
+    var choix = localStorage.getItem("langue");
+    if (choix === "en" || (!choix && /^en\b/i.test(navigator.language || ""))) changerLangue("en");
+  } catch (e) {}
+
+  // Menu mobile
   var nav = document.getElementById("nav");
   var bouton = document.querySelector(".menu-btn");
-
   if (bouton && nav) {
     bouton.addEventListener("click", function () {
       var ouvert = nav.classList.toggle("ouvert");
@@ -17,12 +49,15 @@
     });
   }
 
+  // Ombre de l'en-tête au défilement
+  var entete = document.getElementById("entete");
   if (entete) {
     var marquer = function () { entete.classList.toggle("defile", window.scrollY > 8); };
     marquer();
     window.addEventListener("scroll", marquer, { passive: true });
   }
 
+  // Apparitions douces
   var elements = document.querySelectorAll(".apparait");
   if ("IntersectionObserver" in window) {
     var obs = new IntersectionObserver(function (entrees) {

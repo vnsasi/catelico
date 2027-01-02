@@ -575,3 +575,28 @@ a.contact-lien:hover { background: rgba(255, 255, 255, .15); color: #fff; }
 /* ===== Marges latérales du haut de page (29/12) ===== */
 .conteneur.hero-grille { padding-left: 22px; padding-right: 22px; }
 @media (max-width: 640px) { .conteneur.hero-grille { padding-left: 18px; padding-right: 18px; } }
+
+/* ===== Version Finance & Advisory (02/01/2027) : langue, parcours, réalisations ===== */
+.langue { min-width: 48px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--slate-200); background: #fff; color: var(--indigo-fonce); font: inherit; font-weight: 700; font-size: .85rem; cursor: pointer; transition: border-color var(--transition), background var(--transition); }
+.langue:hover { border-color: var(--teinte-2); background: var(--teinte); }
+.entete-droite { display: flex; align-items: center; gap: 10px; order: 3; }
+.entete-int .nav { margin-left: auto; }
+.deux { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
+@media (min-width: 861px) { .deux { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.deux h3 { font-size: 1.05rem; margin-bottom: 6px; }
+.frise { list-style: none; margin: 22px 0 0; padding: 0 0 0 28px; position: relative; display: grid; gap: 16px; }
+.frise::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--indigo), var(--teinte-2)); border-radius: 2px; }
+.frise li { position: relative; background: #fff; border: 1px solid var(--slate-200); border-radius: 16px; padding: 16px 18px; }
+.frise li::before { content: ""; position: absolute; left: -27px; top: 20px; width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid var(--indigo); }
+.frise b { display: block; color: var(--c-950); }
+.frise span { color: var(--slate-600); font-size: .95rem; }
+.realisations { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.realisation { padding: 24px; border-radius: var(--rayon); background: #fff; border: 1px solid var(--teinte-2); }
+.realisation b { display: block; color: var(--c-950); margin-bottom: 4px; }
+.realisation span { color: var(--slate-600); font-size: .95rem; }
+.note { margin-top: 22px; padding: 16px 18px; border-radius: 14px; background: var(--teinte); border: 1px dashed var(--teinte-2); font-size: .92rem; color: var(--slate-600); }
+.section-grise .note { background: #fff; }
+.fondateur .actions { margin-top: 26px; }
+.btn svg { width: 18px; height: 18px; }
+#contact .mention { margin-top: 18px; }
+@media (max-width: 640px) { .frise { padding-left: 24px; } .frise li::before { left: -23px; } }

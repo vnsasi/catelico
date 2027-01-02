@@ -7,7 +7,7 @@
   textes.forEach(function (el) { el.dataset.fr = el.textContent; });
   var titres = {
     fr: document.title,
-    en: "François Nsasi | Fractional CFO · Catelico"
+    en: "François Nsasi Tsasa | Fractional CFO · CATELICO"
   };
   var boutonLangue = document.getElementById("langue");
 
